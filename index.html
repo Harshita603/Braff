@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braff Law Navbar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── TOP BAR (desktop only) ── -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="logo">
+        <img src="https://cdn.brafflawfirm.com/wp-content/uploads/2026/01/Brafflogo.svg" alt="Braff Law logo">
+      </div>
+      <div class="top-center">Start Your <span>FREE</span> Case Consultation Today →</div>
+      <div class="top-buttons">
+        <button class="btn outline">Get Free Legal Help Now</button>
+        <button class="btn green">Call (213) 370-2483</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+
+    <!-- Mobile hamburger bar (hidden on desktop) -->
+    <div class="hamburger">
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="logo-mobile">
+        <img src="https://cdn.brafflawfirm.com/wp-content/uploads/2026/01/Brafflogo.svg" alt="Braff Law logo">
+      </div>
+      <div class="hamburger-right">
+        <button class="phone-icon-btn" aria-label="Call us">
+          <i class="fa-solid fa-phone"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop nav links (hidden on mobile) -->
+    <div class="nav-links">
+
+      <!-- About dropdown -->
+      <div class="nav-item dropdown simple">
+        <button class="dropdown-toggle" type="button">
+          About <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="dropdown-menu">
+          <div class="dropdown-row"><a href="#">Meet Our Team</a></div>
+          <div class="dropdown-row"><a href="#">No Win No Fee</a></div>
+          <div class="dropdown-row"><a href="#">Injury Claim Calculator</a></div>
+        </div>
+      </div>
+
+      <a href="#">Case Results</a>
+      <a href="#">Testimonials</a>
+
+      <!-- Practice Areas mega menu -->
+      <div class="nav-item practice">
+        <button id="practice-btn" class="nav-btn">
+          Practice Areas <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="practice-menu" class="practice-menu">
+          <div class="practice-table">
+            <div class="practice-row"><a href="#">Car Accidents</a><a href="#">Slip And Fall Accidents</a></div>
+            <div class="practice-row"><a href="#">Motorcycle Accidents</a><a href="#">Pedestrian Accidents</a></div>
+            <div class="practice-row"><a href="#">Bicycle Accidents</a><a href="#">Truck Accidents</a></div>
+            <div class="practice-row"><a href="#">Traumatic Brain Injuries</a><a href="#">Spinal Cord Injury</a></div>
+            <div class="practice-row"><a href="#">Rideshare Accidents</a><a href="#">Uber Accidents</a></div>
+            <div class="practice-row"><a href="#">Lyft Accidents</a><a href="#">Waymo Accidents</a></div>
+            <div class="practice-row"><a href="#">Metrolink Train Accidents</a><a href="#">Dog Bite Accidents</a></div>
+            <div class="practice-row"><a href="#">Premises Liability</a><a href="#">Public Transportation Accidents</a></div>
+            <div class="practice-row"><a href="#">Workers Compensation Lawyers</a><a href="#">Distracted Driver Accidents</a></div>
+            <div class="practice-row"><a href="#">Eaton Wildfire</a><a href=""> </a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Consultation Office Locations -->
+      <div class="nav-item consultation">
+        <button class="dropdown-toggle" type="button">
+          Consultation Office Locations <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="consultation-menu">
+          <div class="consultation-group" data-group="A-D">
+            <button class="group-toggle">A – D <i class="caret fa-solid fa-caret-down"></i></button>
+            <div class="cities-list"></div>
+          </div>
+          <div class="consultation-group" data-group="E-H">
+            <button class="group-toggle">E – H <i class="caret fa-solid fa-caret-down"></i></button>
+            <div class="cities-list"></div>
+          </div>
+          <div class="consultation-group" data-group="I-L">
+            <button class="group-toggle">I – L <i class="caret fa-solid fa-caret-down"></i></button>
+            <div class="cities-list"></div>
+          </div>
+          <div class="consultation-group" data-group="M-P">
+            <button class="group-toggle">M – P <i class="caret fa-solid fa-caret-down"></i></button>
+            <div class="cities-list"></div>
+          </div>
+          <div class="consultation-group" data-group="Q-T">
+            <button class="group-toggle">Q – T <i class="caret fa-solid fa-caret-down"></i></button>
+            <div class="cities-list"></div>
+          </div>
+          <div class="consultation-group" data-group="U-Z">
+            <button class="group-toggle">U – Z <i class="caret fa-solid fa-caret-down"></i></button>
+            <div class="cities-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#">Articles</a>
+      <a href="#">Contact</a>
+      <a href="#">🇲🇽 Español</a>
+
+    </div><!-- /nav-links -->
+  </nav>
+
+  <!-- ── MOBILE OVERLAY DRAWER ── -->
+  <div class="mobile-overlay" id="mobile-overlay">
+    <div class="overlay-backdrop" id="overlay-backdrop"></div>
+    <div class="overlay-drawer" id="overlay-drawer">
+
+      <!-- Drawer header -->
+      <div class="drawer-header">
+        <img src="https://cdn.brafflawfirm.com/wp-content/uploads/2026/01/Brafflogo.svg" alt="Braff Law logo">
+        <button class="drawer-close" id="drawer-close" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Drawer nav items -->
+      <div class="drawer-nav">
+
+        <!-- About -->
+        <div class="drawer-item">
+          <button class="drawer-item-toggle">About <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="drawer-submenu">
+            <a href="#">Meet Our Team</a>
+            <a href="#">No Win No Fee</a>
+            <a href="#">Injury Claim Calculator</a>
+          </div>
+        </div>
+
+        <!-- Case Results -->
+        <div class="drawer-item">
+          <a class="drawer-item-toggle" href="#">Case Results</a>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="drawer-item">
+          <a class="drawer-item-toggle" href="#">Testimonials</a>
+        </div>
+
+        <!-- Practice Areas -->
+        <div class="drawer-item">
+          <button class="drawer-item-toggle">Practice Areas <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="drawer-submenu">
+            <a href="#">Car Accidents</a>
+            <a href="#">Slip And Fall Accidents</a>
+            <a href="#">Motorcycle Accidents</a>
+            <a href="#">Pedestrian Accidents</a>
+            <a href="#">Bicycle Accidents</a>
+            <a href="#">Truck Accidents</a>
+            <a href="#">Traumatic Brain Injuries</a>
+            <a href="#">Spinal Cord Injury</a>
+            <a href="#">Rideshare Accidents</a>
+            <a href="#">Uber Accidents</a>
+            <a href="#">Lyft Accidents</a>
+            <a href="#">Waymo Accidents</a>
+            <a href="#">Metrolink Train Accidents</a>
+            <a href="#">Dog Bite Accidents</a>
+            <a href="#">Premises Liability</a>
+            <a href="#">Public Transportation Accidents</a>
+            <a href="#">Workers Compensation Lawyers</a>
+            <a href="#">Distracted Driver Accidents</a>
+            <a href="#">Eaton Wildfire</a>
+          </div>
+        </div>
+
+        <!-- Consultation Office Locations -->
+        <div class="drawer-item">
+          <button class="drawer-item-toggle">Consultation Office Locations <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="drawer-submenu drawer-submenu--no-pad">
+            <div class="drawer-group" data-group="A-D">
+              <button class="drawer-group-toggle">A – D <i class="fa-solid fa-chevron-down"></i></button>
+              <div class="drawer-cities"></div>
+            </div>
+            <div class="drawer-group" data-group="E-H">
+              <button class="drawer-group-toggle">E – H <i class="fa-solid fa-chevron-down"></i></button>
+              <div class="drawer-cities"></div>
+            </div>
+            <div class="drawer-group" data-group="I-L">
+              <button class="drawer-group-toggle">I – L <i class="fa-solid fa-chevron-down"></i></button>
+              <div class="drawer-cities"></div>
+            </div>
+            <div class="drawer-group" data-group="M-P">
+              <button class="drawer-group-toggle">M – P <i class="fa-solid fa-chevron-down"></i></button>
+              <div class="drawer-cities"></div>
+            </div>
+            <div class="drawer-group" data-group="Q-T">
+              <button class="drawer-group-toggle">Q – T <i class="fa-solid fa-chevron-down"></i></button>
+              <div class="drawer-cities"></div>
+            </div>
+            <div class="drawer-group" data-group="U-Z">
+              <button class="drawer-group-toggle">U – Z <i class="fa-solid fa-chevron-down"></i></button>
+              <div class="drawer-cities"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Articles -->
+        <div class="drawer-item">
+          <a class="drawer-item-toggle" href="#">Articles</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="drawer-item">
+          <a class="drawer-item-toggle" href="#">Contact</a>
+        </div>
+
+      </div><!-- /drawer-nav -->
+
+      <!-- Bottom action bar -->
+      <div class="drawer-bottom">
+        <a href="#" class="chat-btn"><i class="fa-regular fa-comment"></i> Chat</a>
+        <a href="tel:2133702483" class="call-btn"><i class="fa-solid fa-phone"></i> Talk Now</a>
+        <a href="mailto:info@brafflawfirm.com" class="email-btn"><i class="fa-regular fa-envelope"></i> Email</a>
+      </div>
+
+    </div><!-- /overlay-drawer -->
+  </div><!-- /mobile-overlay -->
+
+  <script src="script.js"></script>
+</body>
+</html>
